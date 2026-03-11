@@ -1,0 +1,23 @@
+{
+    "config": {
+        "step": {
+            "confirm": {
+                "description": "Add the discovered device ({name})?"
+            },
+            "user": {
+                "description": "Select a discovered device or enter its BLE address.",
+                "data": {
+                    "address": "BLE address",
+                    "name": "Name (optional)"
+                }
+            }
+        },
+        "error": {
+            "unknown": "Unknown error occurred."
+        },
+        "abort": {
+            "already_configured": "This entry is already configured.",
+            "not_supported": "This device does not appear to be supported."
+        }
+    }
+}

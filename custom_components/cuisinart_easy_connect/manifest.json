@@ -1,0 +1,20 @@
+{
+  "domain": "cuisinart_easy_connect",
+  "name": "Cuisinart Easy Connect BBQ Thermometer",
+  "bluetooth": [
+    {
+      "local_name": "TFG1"
+    }
+  ],
+  "codeowners": [
+    "@elrobertocarlos"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/elrobertocarlos/cuisiniart_easy_connect_bbq_thermomether",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/elrobertocarlos/cuisiniart_easy_connect_bbq_thermomether/issues",
+  "version": "v0.1.0"
+}

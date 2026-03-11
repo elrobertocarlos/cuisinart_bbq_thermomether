@@ -1,6 +1,8 @@
 # https://www.home-assistant.io/integrations/default_config/
 default_config:
 
+go2rtc:
+
 # https://www.home-assistant.io/integrations/homeassistant/
 homeassistant:
   debug: true
@@ -9,4 +11,4 @@ homeassistant:
 logger:
   default: info
   logs:
-    custom_components.integration_blueprint: debug
+    custom_components.cuisinart_easy_connect: debug
