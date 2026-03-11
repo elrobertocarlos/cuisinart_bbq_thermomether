@@ -13,8 +13,8 @@
   "dependencies": [
     "bluetooth"
   ],
-  "documentation": "https://github.com/elrobertocarlos/cuisiniart_easy_connect_bbq_thermomether",
+  "documentation": "https://github.com/elrobertocarlos/cuisinart_bbq_thermomether",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/elrobertocarlos/cuisiniart_easy_connect_bbq_thermomether/issues",
+  "issue_tracker": "https://github.com/elrobertocarlos/cuisinart_bbq_thermomether/issues",
   "version": "v0.1.0"
 }
